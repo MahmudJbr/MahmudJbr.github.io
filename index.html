@@ -369,13 +369,13 @@
 
     .project-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 24px;
     }
 
     .project-card {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       min-width: 0;
       overflow: hidden;
       border: 1px solid var(--line);
@@ -675,6 +675,7 @@
 
       .stats,
       .project-grid,
+      .project-card,
       .sections,
       .experience-list {
         grid-template-columns: 1fr;
@@ -804,7 +805,7 @@
               </div>
               <div class="stat">
                 <div>
-                  <strong>2</strong>
+                  <strong>1</strong>
                   <span>Projekt i fokus</span>
                 </div>
               </div>
@@ -829,49 +830,11 @@
           <p class="section-kicker">Python &amp; C++ · Från idé till kod</p>
           <h2 id="projects-title">Mina projekt</h2>
           <p class="section-intro">
-            En lokal prototyp att utveckla vidare och ett planerat verktyg i C++.
-            Här visar jag vad projekten handlar om och var de befinner sig just nu.
+            Jag planerar ett verktyg i C++ för att jämföra originalfiler med
+            säkerhetskopior. Här visar jag projektets inriktning och status.
           </p>
 
           <div class="project-grid">
-            <article class="project-card" aria-labelledby="driver-card-title">
-              <figure class="project-figure">
-                <div class="project-preview">
-                  <img src="bild/driver-card-dashboard.png" width="2940" height="1912"
-                    loading="lazy" decoding="async"
-                    alt="Administratörsvyn i driver_card med föraröversikt, körpass och överträdelser från testdata.">
-                </div>
-                <figcaption>Skärmbild från den lokala prototypen med testdata.</figcaption>
-              </figure>
-              <div class="project-content">
-                <div class="project-meta">
-                  <span>Backend · Databaser</span>
-                  <span class="project-status">Lokal prototyp</span>
-                </div>
-                <h3 id="driver-card-title">driver_card</h3>
-                <p>
-                  En prototyp för att registrera körpass och raster, med separata
-                  vyer för förare och administratörer. Körhistorik och rapporter
-                  hämtas från MySQL.
-                </p>
-                <ul class="skill-list" aria-label="Teknik i driver_card">
-                  <li>Python</li>
-                  <li>Flask</li>
-                  <li>MySQL</li>
-                  <li>HTML/CSS</li>
-                </ul>
-                <p class="project-note">
-                  Jag arbetar med projektet med AI-stöd. Mitt bidrag hittills har
-                  främst varit testdata och manuell testning. Nästa steg är
-                  tillförlitlig datalagring och automatiska tester.
-                </p>
-                <div class="project-links">
-                  <a class="button" href="https://github.com/MahmudJbr/driver_card">Visa kod på GitHub <span aria-hidden="true">&nbsp;↗</span></a>
-                  <a class="text-link" href="bild/driver-card-dashboard.png" target="_blank" rel="noopener noreferrer">Öppna skärmbild <span class="visually-hidden">i ny flik</span></a>
-                </div>
-              </div>
-            </article>
-
             <article class="project-card" aria-labelledby="backcheck-title">
               <figure class="project-figure">
                 <div class="project-preview plan-preview" aria-hidden="true">
